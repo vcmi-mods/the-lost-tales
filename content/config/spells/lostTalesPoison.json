@@ -25,7 +25,7 @@
 							"poison" : {
 								"type" : "POISON",
 								"val" : 80,
-								"valueType" : "INDEPENDENT_MAX",
+								"valueType" : "AT_LEAST",
 								"duration" : "N_TURNS"
 							},
 							"stackHealth" : {
@@ -62,7 +62,7 @@
 							"poison" : {
 								"type" : "POISON",
 								"val" : 80,
-								"valueType" : "INDEPENDENT_MAX",
+								"valueType" : "AT_LEAST",
 								"duration" : "N_TURNS"
 							},
 							"stackHealth" : {
@@ -86,7 +86,7 @@
 							"poison" : {
 								"type" : "POISON",
 								"val" : 80,
-								"valueType" : "INDEPENDENT_MAX",
+								"valueType" : "AT_LEAST",
 								"duration" : "N_TURNS"
 							},
 							"stackHealth" : {
