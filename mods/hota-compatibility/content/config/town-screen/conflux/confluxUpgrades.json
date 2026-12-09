@@ -55,25 +55,8 @@
 					"campaignBonus" : "BoEup_6.pcx",
 					"border" : "TOELUP_6.bmp",
 					"area" : "TZELUP_6.bmp"
-				},
-				"hordePhoenix" : {
-					"animation" : "hota/TBELHrd3.def",
-					"border" : "hota/phoenixHordeBorder.png",
-					"area" : "hota/phoenixHordeArea.png",
-					"x" : 685,
-					"y" : 105,
-					"z" : 1
-				},
-				"hordePhoenixUpgr" : {
-					"animation" : "hota/TBELHrd4",
-					"border" : "hota/phoenixHordeUpgradedBorder.png",
-					"area" : "hota/phoenixHordeUpgradedArea.png",
-					"x" : 685,
-					"y" : 105,
-					"z" : 1
 				}
 			},
-			"hallBackground" : "TPTHBKTW",
 			"buildingsIcons" : "town-screen/conflux/AltHallElem.DEF",
 			"hallSlots" : [
 				[
@@ -166,62 +149,8 @@
 					]
 				]
 			],
-			"creatures" : [
-				[
-					"pixie",
-					"sprite"
-				],
-				[
-					"airElemental",
-					"stormElemental",
-					"greatAirElemental"
-				],
-				[
-					"waterElemental",
-					"iceElemental",
-					"greatWaterElemental"
-				],
-				[
-					"fireElemental",
-					"energyElemental",
-					"greatFireElemental"
-				],
-				[
-					"earthElemental",
-					"magmaElemental",
-					"greatEarthElemental"
-				],
-				[
-					"psychicElemental",
-					"magicElemental",
-					"greatPsychicElemental"
-				],
-				[
-					"firebird",
-					"phoenix",
-					"suzaku"
-				]
-			],
 
 			"buildings" : {
-				"dwellingUpLvl2" : {
-					"description" : "The Altar of Air allows you to recruit Storm Elementals or Great Air Elementals."
-				},
-				"dwellingUpLvl3" : {
-					"description" : "The Altar of Water allows you to recruit Ice Elementals or Great Water Elementals."
-				},
-				"dwellingUpLvl4" : {
-					"description" : "The Altar of Fire allows you to recruit Energy Elementals or Great Fire Elementals."
-				},
-				"dwellingUpLvl5" : {
-					"description" : "The Altar of Earth allows you to recruit Magma Elementals or Great Earth Elementals."
-				},
-				"dwellingUpLvl6" : {
-					"description" : "The Altar of Thought allows you to recruit Magic Elementals or Great Psychic Elementals."
-				},
-				"dwellingUpLvl7" : {
-					"description" : "The Pyre allows you to recruit Phoenixes or Suzakus."
-				},
 				"dwellingUpLvl2alt" : {
 					"description" : "The Altar of Air allows you to recruit Storm Elementals or Great Air Elementals.",
 					"name" : "Upg. Altar of Air",
@@ -287,34 +216,6 @@
 					"upgrades" : "dwellingUpLvl7",
 					"mode" : "auto",
 					"id" : 50
-				},
-				"hordePhoenix" : {
-					"description" : "The Vault of Ashes increases Firebirds production by 1 per week.",
-					"name" : "Vault of Ashes",
-
-					"cost" : {
-						"mercury" : 5,
-						"gold" : 5000
-					},
-					"requires" : [
-						"dwellingLvl7"
-					],
-					"id" : 24
-				},
-				"hordePhoenixUpgr" : {
-					"description" : "The Vault of Ashes increases Phoenixes production by 1 per week.",
-					"name" : "Vault of Ashes",
-
-					"cost" : {
-						"mercury" : 5,
-						"gold" : 5000
-					},
-					"upgrades" : "hordePhoenix",
-					"requires" : [
-						"dwellingUpLvl7"
-					],
-					"mode" : "auto",
-					"id" : 25
 				}
 			}
 		}
