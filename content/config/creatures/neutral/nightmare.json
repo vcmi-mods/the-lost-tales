@@ -49,7 +49,7 @@
 			},
 			"fearless" : {
 				"type" : "FEARFUL",
-				"valueType" : "INDEPENDENT_MIN",
+				"valueType" : "AT_MOST",
 				"description" : "@creatures.core.azureDragon.bonus.fearless",
 				"val" : 0,
 				"hidden" : false
