@@ -97,7 +97,6 @@
 	},
 	"hota.cove:seaWitch" : {
 		"graphics" : {
-			"map" : "hota/cove/creatures/adventureMap/AVWPRIES.def",
 			"iconSmall" : "hota/cove/creatures/iconSmall/cove_lvl5"
 		},
 		"abilities" : {
@@ -114,7 +113,6 @@
 	},
 	"hota.cove:sorceress" : {
 		"graphics" : {
-			"map" : "hota/cove/creatures/adventureMap/AVWSORCS.def",
 			"iconSmall" : "hota/cove/creatures/iconSmall/cove_lvl5up"
 		},
 		"abilities" : {
